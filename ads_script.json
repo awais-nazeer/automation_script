@@ -1,0 +1,1469 @@
+[
+  {
+    "type": "metadata",
+    "config": {
+      "title": "Advanced Browser Automation Script with Human-Like Interaction Patterns",
+      "purpose": "This script simulates natural human browsing behavior to avoid detection by anti-bot systems. It creates realistic page interactions with randomized timing and movement patterns.",
+      "humanizationTechniques": [
+        "Random wait intervals between actions (varies each execution)",
+        "Natural scrolling patterns (top, middle, bottom) with smooth transitions",
+        "Varied scroll distances that change between pages",
+        "Random wheel movements to simulate human imprecision",
+        "Multiple page visits with slightly different behavior patterns",
+        "Occasional keyboard interactions for authenticity"
+      ],
+      "customizationGuide": [
+        "Modify timeoutMin/timeoutMax values to adjust wait time randomization",
+        "Change URLs to target different websites (currently using google.com)",
+        "Adjust randomWheelDistance values to match different screen sizes",
+        "Add more keyboard interactions for increased human-like behavior"
+      ],
+      "changelog": [
+        "Added detailed documentation for humanization techniques",
+        "Enhanced randomization parameters for more natural behavior",
+        "Implemented varied interaction patterns across different pages"
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 1"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 506,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 1 processing"
+    }
+  },
+  {
+    "type": "newPage",
+    "config": {}
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 2"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 636,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 2 processing"
+    }
+  },
+  {
+    "type": "newPage",
+    "config": {}
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 3"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 667,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 3 processing"
+    }
+  },
+  {
+    "type": "newPage",
+    "config": {}
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 4"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 674,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 4 processing"
+    }
+  },
+  {
+    "type": "newPage",
+    "config": {}
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 5"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 695,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 5 processing"
+    }
+  },
+  {
+    "type": "newPage",
+    "config": {}
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 6"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 725,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 6 processing"
+    }
+  },
+  {
+    "type": "keyboard",
+    "config": {
+      "type": "PageDown",
+      "remark": "Random PageDown interaction for natural behavior"
+    }
+  },
+  {
+    "type": "newPage",
+    "config": {}
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 7"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 644,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 7 processing"
+    }
+  },
+  {
+    "type": "newPage",
+    "config": {}
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 8"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 483,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 8 processing"
+    }
+  },
+  {
+    "type": "newPage",
+    "config": {}
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 9"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 793,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 9 processing"
+    }
+  },
+  {
+    "type": "newPage",
+    "config": {}
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 10"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 473,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 10 processing"
+    }
+  },
+  {
+    "type": "newPage",
+    "config": {}
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 11"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 756,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 11 processing"
+    }
+  },
+  {
+    "type": "keyboard",
+    "config": {
+      "type": "Enter",
+      "remark": "Random Enter interaction for natural behavior"
+    }
+  },
+  {
+    "type": "newPage",
+    "config": {}
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 5000,
+      "timeoutMin": 3500,
+      "timeoutMax": 7500,
+      "remark": "Wait before loading page 12"
+    }
+  },
+  {
+    "type": "gotoUrl",
+    "config": {
+      "url": "google.com",
+      "timeout": 45000,
+      "remark": "Navigate to google.com"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "bottom",
+      "remark": "Scroll to bottom",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 2000,
+      "timeoutMax": 4000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 597,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "middle",
+      "remark": "Scroll to middle",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 3000,
+      "timeoutMin": 1500,
+      "timeoutMax": 3000,
+      "remark": "Wait between scroll actions"
+    }
+  },
+  {
+    "type": "scrollPage",
+    "config": {
+      "rangeType": "window",
+      "selectorRadio": "CSS",
+      "selector": "",
+      "serial": 1,
+      "distance": 0,
+      "type": "smooth",
+      "scrollType": "position",
+      "position": "top",
+      "remark": "Scroll to top",
+      "randomWheelDistance": [
+        100,
+        200
+      ],
+      "randomWheelSleepTime": [
+        250,
+        350
+      ]
+    }
+  },
+  {
+    "type": "waitTime",
+    "config": {
+      "timeoutType": "randomInterval",
+      "timeout": 8000,
+      "timeoutMin": 6000,
+      "timeoutMax": 12000,
+      "remark": "Final wait for page 12 processing"
+    }
+  },
+  {
+    "type": "getUrl",
+    "config": {
+      "type": "href",
+      "key": "",
+      "variable": "",
+      "remark": "Get current URL after automation completion"
+    }
+  },
+  {
+    "type": "closePage",
+    "config": {
+      "remark": "Close final page after automation completion"
+    }
+  }
+]
